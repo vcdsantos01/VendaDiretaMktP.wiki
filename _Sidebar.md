@@ -1,5 +1,5 @@
 ### Marketplace
-* [HOME](https://github.com/vcdsantos01/FDI/wiki)
+* [HOME](https://github.com/vcdsantos01/VendaDiretaMktP/wiki)
 * [DESCRIÇÃO](https://github.com/vcdsantos01/VendaDiretaMktP/wiki/DESCRI%C3%87%C3%83O)
 * [VIDEO](https://github.com/vcdsantos01/VendaDiretaMktP/wiki/VIDEO)
 
@@ -8,4 +8,4 @@
 * [ATIVIDADE](https://github.com/vcdsantos01/VendaDiretaMktP/wiki/ATIVIDADE)
 
 ### PROTÓTIPO
-* [SITE](https://github.com/vcdsantos01/FDI/wiki/Prot%C3%B3tipo-Tela)
+* [SITE]()
