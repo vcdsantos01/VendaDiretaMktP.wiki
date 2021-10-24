@@ -1,2 +1,2 @@
-![VENDA DIRETA](https://i.imgur.com/w7WBTeC.png)<br>
+![VENDA DIRETA](https://i.imgur.com/0H4BlvZ.png)<br>
 <br><br>
