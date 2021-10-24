@@ -4,8 +4,8 @@
 * [VIDEO](https://github.com/vcdsantos01/VendaDiretaMktP/wiki/VIDEO)
 
 ### DIAGRAMAS
-* [CASOS DE USO](https://github.com/vcdsantos01/FDI/wiki/CASOS-DE-USO)
-* [ATIVIDADE](https://github.com/vcdsantos01/FDI/wiki/Diagrama-de-Classes)
+* [CASOS DE USO](https://github.com/vcdsantos01/VendaDiretaMktP/wiki/CASOS-DE-USO)
+* [ATIVIDADE](https://github.com/vcdsantos01/VendaDiretaMktP/wiki/ATIVIDADE)
 
 ### PROTÓTIPO
 * [SITE](https://github.com/vcdsantos01/FDI/wiki/Prot%C3%B3tipo-Tela)
