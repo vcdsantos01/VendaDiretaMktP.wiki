@@ -7,5 +7,9 @@
 * [CASOS DE USO](https://github.com/vcdsantos01/VendaDiretaMktP/wiki/CASOS-DE-USO)
 * [ATIVIDADE](https://github.com/vcdsantos01/VendaDiretaMktP/wiki/ATIVIDADE)
 
+### ESPECIFICAÇÕES
+* [ESPECIFICACÃO | CADASTRO](https://github.com/vcdsantos01/VendaDiretaMktP/wiki/ESPECIFICA%C3%87%C3%83O-%7C-CADASTRO)
+* [ESPECIFICACÃO | FAZER PEDIDO](https://github.com/vcdsantos01/VendaDiretaMktP/wiki/ESPECIFICA%C3%87%C3%83O-%7C-FAZER-PEDIDO)
+
 ### PROTÓTIPO
 * [SITE](https://github.com/vcdsantos01/VendaDiretaMktP/wiki/SITE)
