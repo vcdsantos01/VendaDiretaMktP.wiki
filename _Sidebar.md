@@ -12,4 +12,4 @@
 * [ESPECIFICACÃO | FAZER PEDIDO](https://github.com/vcdsantos01/VendaDiretaMktP/wiki/ESPECIFICA%C3%87%C3%83O-%7C-FAZER-PEDIDO)
 
 ### PROTÓTIPO
-* [SITE](https://github.com/vcdsantos01/VendaDiretaMktP/wiki/SITE)
+* [TELAS](https://github.com/vcdsantos01/VendaDiretaMktP/wiki/SITE)
