@@ -1,7 +1,9 @@
 ### Marketplace
 * [HOME](https://github.com/vcdsantos01/VendaDiretaMktP/wiki)
 * [DESCRIÇÃO](https://github.com/vcdsantos01/VendaDiretaMktP/wiki/DESCRI%C3%87%C3%83O)
+* [ATIVIDADES DE NEGÓCIO](https://github.com/vcdsantos01/VendaDiretaMktP/wiki/ATIVIDADES-DE-NEG%C3%93CIO)
 * [VIDEO](https://github.com/vcdsantos01/VendaDiretaMktP/wiki/VIDEO)
+
 
 ### DIAGRAMAS
 * [CASOS DE USO](https://github.com/vcdsantos01/VendaDiretaMktP/wiki/CASOS-DE-USO)
